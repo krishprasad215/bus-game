@@ -1,0 +1,6 @@
+{
+  "name": "MetroTransit 3D — Open-World Bus Simulator",
+  "description": "An expansive 3D open-world bus simulation game with realistic heavy-vehicle physics, dynamic AI traffic, waiting passengers, customizable interiors, varying weather, on-screen joystick & pedals, and a full bus & gear upgrade shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
